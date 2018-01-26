@@ -1,4 +1,3 @@
-# Water Festival Style Guide
 This is the style guide you should be following when developing on this code base.  Failure to do so will result in DISASTROUS consequences!!
 
 _This guide is inspired by [Airbnb's style guide](https://github.com/airbnb/javascript/tree/master/react)._
