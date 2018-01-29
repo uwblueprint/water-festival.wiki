@@ -7,7 +7,8 @@ e.g. You want to work on ticket 001-Make Title Blue
 3. Work on your code.
 4. Once done, update your branch by pulling from master: `git pull --rebase`
 5. Fix any merge conflicts.
-6. Once ensured that app is still working after pulling, create a new pull request (PR) [here](https://github.com/uwblueprint/water-festival/pulls)
-7. Go through your changed code and make sure only the files you want to change are in the PR.
-8. Assign reviewers to help review your code.
-9. Once > 2 reviewers have approved your PR, your ticket can be merged in to master.
+6. Run `npm run lint` to ensure that you're adhering to the style guide.
+7. Once ensured that app is still working after pulling, create a new pull request (PR) [here](https://github.com/uwblueprint/water-festival/pulls)
+8. Go through your changed code and make sure only the files you want to change are in the PR.
+9. Assign reviewers to help review your code.
+10. Once > 2 reviewers have approved your PR, your ticket can be merged in to master.
