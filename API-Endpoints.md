@@ -21,6 +21,22 @@
 #### Request Method: GET
 #### Required Parameters: None
 #### JSON Result:
+Array of:
+| Key | Type | Description |
+| ---- | ---- | ----------- |
+| id  | String | |
+| createdAt | Date | When the object was created |
+| question | String | |
+| answer| String | |
+
+
+***
+
+### Get single FAQ
+#### Endpoint: `/faq/id/:id`
+#### Request Method: GET
+#### Required Parameters: None
+#### JSON Result:
 
 | Key | Type | Description |
 | ---- | ---- | ----------- |
@@ -113,6 +129,30 @@ Array of:
 
 ***
 
+### Get single activity
+#### Endpoint: `/activities/id/:id`
+#### Request Method: GET
+#### Required Parameters: None
+#### JSON Result:
+
+| Key | Type | Description |
+| ---- | ---- | ----------- |
+| id  | String | |
+| createdAt | Date | When the object was created |
+| title| String | |
+| description| String | |
+| startTime| Date | |
+| endTime| Date| |
+| station| Number| station number of activity |
+| grade| Number| |
+| imageURI| String | URL to activity's image|
+| isNewActivity| Boolean| true if it is a new activity for this year|
+| isOpen| Boolean| true if activity is open|
+| state| String| more details on state (used when `isOpen` is false) |
+
+
+***
+
 ### Delete a list of activities
 #### Endpoint: `/activities/delete`
 #### Request Method: DELETE
@@ -174,12 +214,31 @@ Array of:
 
 ***
 
-### Get list of activities
+### Get list of users
 #### Endpoint: `/users/list`
 #### Request Method: GET
 #### Required Parameters: None
 #### JSON Result:
 Array of:
+
+| Key | Type | Description |
+| ---- | ---- | ----------- |
+| id  | String | |
+| createdAt | Date | When the object was created |
+| name| String | |
+| school| String | |
+| day| Number| Day of event attending (1 - 5) |
+| phoneNumber| String| |
+| activities| Array[String]| List of user's selected activities |
+
+
+***
+
+### Get single user
+#### Endpoint: `/users/id/:id`
+#### Request Method: GET
+#### Required Parameters: None
+#### JSON Result:
 
 | Key | Type | Description |
 | ---- | ---- | ----------- |
