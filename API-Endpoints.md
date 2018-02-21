@@ -314,31 +314,28 @@ Array of:
 
 ***
 
-# Users
+# Alerts
 
-### Create new user
-#### Endpoint: `/users/insert`
+### Create new alert
+#### Endpoint: `/alerts/insert`
 #### Request Method: POST
 #### Required Parameters:
 | Key | Type | Description |
 | ---- | ---- | ----------- |
-| name| String | Full name|
-| username| String | |
-| school| String | |
-| day| Number| Day of event attending (1 - 5) |
-| phoneNumber| String| |
-| password| String| |
-| activities| Array[String]| List of user's selected activities |
+| name| String ||
+| description| String | |
+| isSmsSent| Boolean | |
+
 #### JSON Result:
 | Key | Type | Description |
 | ---- | ---- | ----------- |
 | message| String | |
-| user| User| new UserObject |
+| alert| Alert| new AlertObject |
 
 ***
 
-### Get list of users
-#### Endpoint: `/users/list`
+### Get list of alerts
+#### Endpoint: `/alerts/list`
 #### Request Method: GET
 #### Required Parameters: None
 #### JSON Result:
@@ -346,47 +343,36 @@ Array of:
 
 | Key | Type | Description |
 | ---- | ---- | ----------- |
-| id  | String | |
 | createdAt | Date | When the object was created |
-| name| String | Full name|
-| username| String | |
-| school| String | |
-| day| Number| Day of event attending (1 - 5) |
-| phoneNumber| String| |
-| password| String| |
-| activities| Array[String]| List of user's selected activities |
-
+| name| String | |
+| description| String | |
+| isSmsSent| Boolean | |
 
 ***
 
-### Get single user
-#### Endpoint: `/users/id/:id`
+### Get single alert
+#### Endpoint: `/alerts/id/:id`
 #### Request Method: GET
 #### Required Parameters: None
 #### JSON Result:
 
 | Key | Type | Description |
 | ---- | ---- | ----------- |
-| id  | String | |
 | createdAt | Date | When the object was created |
-| name| String | Full name|
-| username| String | |
-| school| String | |
-| day| Number| Day of event attending (1 - 5) |
-| phoneNumber| String| |
-| password| String| |
-| activities| Array[String]| List of user's selected activities |
+| name| String | |
+| description| String | |
+| isSmsSent| Boolean | |
 
 
 ***
 
-### Delete a list of users
-#### Endpoint: `/users/delete`
+### Delete a list of alerts
+#### Endpoint: `/alerts/delete`
 #### Request Method: DELETE
 #### Required Parameters:
 | Key | Type | Description |
 | ---- | ---- | ----------- |
-| userIDs| Array[String]| array of user IDs to be deleted |
+| alertIDs| Array[String]| array of alert IDs to be deleted |
 #### JSON Result:
 | Key | Type | Description |
 | ---- | ---- | ----------- |
@@ -394,44 +380,23 @@ Array of:
 
 ***
 
-### Update a user
-#### Endpoint: `/users/edit`
+### Update an alert
+#### Endpoint: `/alert/edit`
 #### Request Method: PUT
 #### Required Parameters:
+
 | Key | Type | Description |
 | ---- | ---- | ----------- |
-| id  | String | id of User to be updated |
-| name| String | Full name|
-| username| String | |
-| school| String | |
-| day| Number| Day of event attending (1 - 5) |
-| phoneNumber| String| |
-| password| String| |
-| activities| Array[String]| List of user's selected activities |
+| id  | String | id of Alert to be updated |
+| name| String ||
+| description| String | |
+| isSmsSent| Boolean | |
+
 #### JSON Result:
 | Key | Type | Description |
 | ---- | ---- | ----------- |
 | message| String | |
-| user| User| UserObject with updated fields |
+| alert| Alert| AlertObject with updated fields |
 
 
 ***
-
-### Authenticate a user
-#### Endpoint: `/users/authenticate`
-#### Request Method: POST
-#### Required Parameters:
-| Key | Type | Description |
-| ---- | ---- | ----------- |
-| username| String | |
-| password| String| |
-#### JSON Result:
-| Key | Type | Description |
-| ---- | ---- | ----------- |
-| success| String | true if authentication successful |
-| user| User| UserObject with updated fields (if successful) |
-| error| String| error message (if unsuccessful)
-
-
-***
-
